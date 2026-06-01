@@ -1,0 +1,5 @@
+﻿pablo@MSI MINGW64 ~/OneDrive/Documentos/Projs&Labs/OyD-Course/oyd-exercise-6-2
+$ terraform output
+alb_arn = "arn:aws:elasticloadbalancing:us-east-1:343147895833:loadbalancer/app/mediastream-vpc-dev-alb/9ca146f2fc9df2ef"
+alb_dns_name = "mediastream-vpc-dev-alb-255986678.us-east-1.elb.amazonaws.com"
+target_group_arn = "arn:aws:elasticloadbalancing:us-east-1:343147895833:targetgroup/mediastream-vpc-dev-tg/e9d172695611c4bd"

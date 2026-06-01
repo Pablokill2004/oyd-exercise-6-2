@@ -1,0 +1,10 @@
+﻿pablo@MSI MINGW64 ~/OneDrive/Documentos/Projs&Labs/OyD-Course/oyd-exercise-6-2
+$ terraform state list
+data.aws_instance.api
+data.aws_subnets.public
+data.aws_vpc.main
+aws_lb.api
+aws_lb_listener.http
+aws_lb_target_group.api
+aws_lb_target_group_attachment.api
+aws_security_group.alb
