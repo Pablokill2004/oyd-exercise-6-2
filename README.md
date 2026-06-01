@@ -1,7 +1,7 @@
 # Exercise 6.2 — ALB with Listener and Target Group - by Pablo
 
 **Course:** Optimizaciones y Despeño — Cloud Deployment Automation  
-**Session:** 6 — May 28, 2026
+**Session:** 6 — May 31, 2026
 
 ## Overview
 
